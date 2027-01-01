@@ -1,0 +1,13 @@
+:root { color-scheme: dark; }
+body { margin: 0; padding: 14px; background: #071e24; color: #e3f0eb; font: 13px/1.5 -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { margin: 0; font-size: 14px; font-weight: 600; }
+button { font: inherit; color: inherit; background: none; border: 1px solid #1a3b44; border-radius: 7px; padding: 5px 10px; cursor: pointer; }
+button:hover { background: #112e35; }
+button:focus-visible { outline: 2px solid #50f9bf; outline-offset: 2px; }
+#note { color: #a2bcba; margin: 12px 0 0; }
+ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
+li { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; padding: 10px 12px; background: #112e35; border: 1px solid #1a3b44; border-radius: 8px; }
+.title { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.status { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 12px; }
+.detail { grid-column: 1 / -1; color: #a2bcba; font-size: 12px; }
