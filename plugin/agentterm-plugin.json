@@ -2,16 +2,16 @@
   "manifestVersion": 1,
   "id": "AgentTerm/agentterm-panel-example",
   "name": "Session board (example)",
-  "version": "1.0.0",
-  "description": "A panel that lists your sessions with their state, and notifies you when one changes state.",
+  "version": "1.1.0",
+  "description": "A panel that lists your sessions with their state, branch and waiting time, and takes you to the one you click.",
   "author": "AgentTerm contributors",
   "license": "MIT",
   "homepage": "https://github.com/AgentTerm/agentterm-panel-example",
-  "engines": { "agentterm": ">=0.3.0" },
+  "engines": { "agentterm": ">=0.4.0" },
   "contributes": {
     "commands": [ { "id": "refresh", "title": "Session board: refresh" } ]
   },
   "main": "main.js",
   "panels": [ { "id": "board", "title": "Sessions", "entry": "panel.html" } ],
-  "permissions": [ "sessions:read", "notifications" ]
+  "permissions": [ "sessions:read", "notifications", "navigate" ]
 }
